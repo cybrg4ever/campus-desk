@@ -28,7 +28,7 @@ SQL parameters keep user input separate from query syntax. The page renderer esc
 
 Run evaluate.py to reproduce the cases in evaluation.txt. The suite starts the real application handler, makes HTTP requests as the fictional users, checks response status and visible content, and checks stored data where relevant. The other-student test covers a direct request to a known ticket and an attempted reply; it also checks that the rejected reply was never saved. The closure test checks both the staff transition and refusal of a later reply.
 
-The ten test methods cover the role matrix, private ticket access, lifecycle rules, output handling, input validation, session rotation, expiry, logout, and form verification. These are automated functional security checks on a local application. Deployment security, load testing and usability with real students require separate evaluation.
+The eleven test methods cover the role matrix, private ticket access, lifecycle rules, output handling, input validation, session rotation, expiry, logout, and form verification. These are automated functional security checks on a local application. Deployment security, load testing and usability with real students require separate evaluation.
 
 ## Reference points
 

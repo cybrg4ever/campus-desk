@@ -1,5 +1,6 @@
 test_cookie_rotation_and_expiry (__main__.PortalChecks.test_cookie_rotation_and_expiry) ... ok
 test_invalid_input_preserves_ticket_state (__main__.PortalChecks.test_invalid_input_preserves_ticket_state) ... ok
+test_local_form_login_policy (__main__.PortalChecks.test_local_form_login_policy) ... ok
 test_only_staff_can_close (__main__.PortalChecks.test_only_staff_can_close) ... ok
 test_other_student_cannot_list_read_or_reply (__main__.PortalChecks.test_other_student_cannot_list_read_or_reply) ... ok
 test_owner_can_read_and_reply (__main__.PortalChecks.test_owner_can_read_and_reply) ... ok
@@ -10,6 +11,6 @@ test_staff_can_list_tickets_but_cannot_create_as_student (__main__.PortalChecks.
 test_text_round_trip_and_html_escaping (__main__.PortalChecks.test_text_round_trip_and_html_escaping) ... ok
 
 ----------------------------------------------------------------------
-Ran 10 tests in 3.737s
+Ran 11 tests in 3.919s
 
 OK

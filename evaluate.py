@@ -100,6 +100,19 @@ class PortalChecks(unittest.TestCase):
         self.alice.cookie = old
         self.assertEqual(self.alice.visit(self.ticket)[2],"/login")
 
+    def test_local_form_login_policy(self):
+        client = Client(self.port)
+        with closing(HTTPConnection("127.0.0.1", self.port, timeout=5)) as connection:
+            connection.request("GET", "/login")
+            response = connection.getresponse()
+            self.assertEqual(response.getheader("Referrer-Policy"), "same-origin")
+            response.read()
+        client.visit("/login")
+        data = {"username": "alice", "password": self.credentials["alice"]}
+        self.assertEqual(client.visit("/login", data, origin="null")[0], 403)
+        origin = f"http://127.0.0.1:{self.port}"
+        self.assertEqual(client.visit("/login", data, origin=origin)[0], 303)
+
     def test_password_and_anonymous_access(self):
         client = Client(self.port)
         self.assertEqual(client.visit(self.ticket)[2],"/login")
