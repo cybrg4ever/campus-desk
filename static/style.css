@@ -1,0 +1,11 @@
+:root{font:16px/1.5 "Inter",system-ui,sans-serif;color:#192b3c;background:#f2f5f7}
+*{box-sizing:border-box}body{margin:0}header{background:#173647;color:white}
+.bar,main{max-width:54rem;margin:auto;padding:1.2rem}.bar,nav,li{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.brand{font-size:1.3rem;font-weight:750;color:white;text-decoration:none}.bar form{margin:0}
+main{padding-block:2rem}h1{font-size:clamp(2rem,5vw,3.2rem);letter-spacing:-.05em;line-height:1.1;margin:1rem 0 1.5rem}h2{margin-top:0;font-size:1.3rem}
+section{background:white;border:1px solid #c6d4d9;border-radius:.8rem;padding:clamp(1.1rem,3vw,2rem);margin:1rem 0}
+.login{max-width:31rem;margin:3rem auto}a{color:#0f5664}ul{margin:0;padding:0}li{padding:.7rem 0}li+li,article+article{border-top:1px solid #dce5e9}
+li span{color:#405d68}section form{margin-top:1rem}label{font-weight:650;display:block;margin:.8rem 0}
+input,textarea{display:block;width:100%;padding:.65rem;border:1px solid #819aa7;border-radius:.35rem;font:inherit;margin-top:.25rem}
+button{cursor:pointer;background:#125767;color:white;border:1px solid transparent;border-radius:.35rem;padding:.6rem 1rem;font:inherit;font-weight:650}.quiet{background:white;color:#154856;border-color:#9eb7c2}
+.message{white-space:pre-wrap}a,p,h1,strong{overflow-wrap:anywhere}:focus-visible{outline:3px solid #d18216;outline-offset:2px}
